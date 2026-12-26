@@ -1,0 +1,28 @@
+# .NET build outputs
+bin/
+obj/
+**/bin/
+**/obj/
+
+# IDE files
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+
+# Local secrets and environment
+.env
+.env.*
+*.pfx
+*.key
+secrets.json
+appsettings.*.local.json
+
+# Temporary files
+*.log
+*.tmp
+*~
+
+# Local source backups
+*.bak
